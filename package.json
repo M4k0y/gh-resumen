@@ -1,0 +1,10 @@
+{
+  "name": "gh-resumen",
+  "version": "0.1.0",
+  "description": "Resumen rápido de un repositorio de GitHub en el terminal (API pública, sin token).",
+  "bin": { "gh-resumen": "bin/gh-resumen.js" },
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "keywords": ["github", "cli", "resumen"]
+}
