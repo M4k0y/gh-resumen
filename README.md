@@ -1,16 +1,25 @@
 # gh-resumen
 
-Resumen de un repositorio de GitHub en el terminal. Usa la API pública, sin token ni dependencias.
+A short summary of a GitHub repository in your terminal: stars, forks, open issues, license, languages, last 5 commits and warnings (archived, no license, inactive, fork). No token and no dependencies. Node 18 or later.
 
+*"Resumen" is Spanish for summary. The command output is in Spanish.*
+
+## Use it
+
+```bash
+npx github:M4k0y/gh-resumen anthropics/skills
+npx github:M4k0y/gh-resumen https://github.com/user/repo --json
 ```
-node bin/gh-resumen.js anthropics/skills
-node bin/gh-resumen.js https://github.com/usuario/repo --json
-```
 
-Muestra estrellas, forks, issues abiertos, licencia, última actividad, lenguajes, últimos 5 commits y avisos (archivado, sin licencia, inactivo, fork).
+## Limits
 
-Requisitos: Node 18 o superior. Límite de la API pública: 60 consultas por hora.
+- Public repositories only.
+- The GitHub API allows 60 requests an hour without a token, and each summary uses 3.
 
 Tests: `npm test`.
 
-Licencia: MIT.
+## About
+
+I built it with help from Claude. More of my work: **[m4k0y.github.io](https://m4k0y.github.io)**
+
+MIT license.
