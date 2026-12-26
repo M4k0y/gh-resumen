@@ -1,5 +1,7 @@
 # gh-resumen
 
+[![Tests](https://github.com/M4k0y/gh-resumen/actions/workflows/tests.yml/badge.svg)](https://github.com/M4k0y/gh-resumen/actions/workflows/tests.yml)
+
 A short summary of a GitHub repository in your terminal: stars, forks, open issues, license, languages, last 5 commits and warnings (archived, no license, inactive, fork). No token and no dependencies. Node 18 or later.
 
 *"Resumen" is Spanish for summary. The command output is in Spanish.*
